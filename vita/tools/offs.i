@@ -1,0 +1,9 @@
+ResolutionsList	equ	158
+BitMapExtra	equ	1354
+CLUT	equ	578
+SetSwitch	equ	282
+SetColorArray	equ	286
+SetGC	equ	294
+SetPanning	equ	298
+SetInterrupt	equ	350
+SoftInterrupt	equ	90

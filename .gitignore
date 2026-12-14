@@ -1,0 +1,8 @@
+*.o
+capsimg*
+conf/*.uae
+conf/*.conf
+kickstarts/*.rom
+savestates/*.uss
+screenshots/*.png
+/.project
